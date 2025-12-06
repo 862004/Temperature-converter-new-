@@ -14,7 +14,11 @@ function convert(){
         temp=Number(textBox.value);
         temp=(temp-32)*(5/9);
         result.textContent=temp.toFixed(1)+"C";
-    }else{
+    }else if (toKelvinFromC.checked) {
+        temp = temp + 273.15;
+        result.textContent = temp.toFixed(2) + "K";
+    }
+    else{
         result.textContent="Select a unit";
     }
 }
